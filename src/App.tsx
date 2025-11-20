@@ -1,34 +1,21 @@
-import { useState } from "react";
-import reactLogo from "./assets/react.svg";
-import viteLogo from "/vite.svg";
+
 import "./App.css";
 
 function App() {
-  const [count, setCount] = useState(0);
-
   return (
-    <>
-      <div>
-        <a href="https://vitejs.dev" target="_blank">
-          <img src={viteLogo} className="logo" alt="Vite logo" />
-        </a>
-        <a href="https://react.dev" target="_blank">
-          <img src={reactLogo} className="logo react" alt="React logo" />
-        </a>
-      </div>
-      <h1>Vite + React</h1>
-      <div className="card">
-        <button onClick={() => setCount((count) => count + 1)}>
-          count is {count}
-        </button>
-        <p>
-          Edit <code>src/App.tsx</code> and save to test HMR
+    <div className="retro-2000s-bg">
+      <div className="retro-2000s-border">
+        <h1 className="retro-2000s-heading">Hello World!</h1>
+        <p className="retro-2000s-text">
+          Welcome to the 00's! <span role="img" aria-label="sparkles">✨</span>
         </p>
+        <img
+          src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExYWdta3kwazF6bmpuMDh2MmsyMm5na3l3dHlwNnVmbW84a3R2azFmbSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/rcgE2iV2ElXkk/giphy.gif"
+          alt="Dancing Banana"
+          className="retro-2000s-gif"
+        />
       </div>
-      <p className="read-the-docs">
-        Click on the Vite and React logos to learn more
-      </p>
-    </>
+    </div>
   );
 }
 

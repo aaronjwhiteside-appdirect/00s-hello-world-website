@@ -1,4 +1,58 @@
 #root {
+  background: #00c3ff; /* Classic bright gradient background */
+  background: linear-gradient(135deg, #00c3ff 0%, #ffff1c 100%);
+}
+
+.retro-2000s-bg {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+.retro-2000s-border {
+  background: #fffbe7;
+  padding: 3rem 4rem;
+  border: 8px ridge #ff00cc;
+  box-shadow: 0 0 40px #ff00ccaa, 0 0 20px #00c3ffaa inset;
+  border-radius: 18px;
+  text-align: center;
+  max-width: 430px;
+}
+
+.retro-2000s-heading {
+  color: #0033cc;
+  font-family: 'Comic Sans MS', 'Comic Sans', cursive, sans-serif;
+  font-size: 3rem;
+  letter-spacing: 2px;
+  margin-bottom: 0.5em;
+  text-shadow: 2px 2px 8px #fffb00, 0 0 10px #ff00cc;
+  animation: retro-blink 1.7s infinite alternate;
+}
+
+.retro-2000s-text {
+  color: #c72300;
+  font-family: 'Comic Sans MS', 'Comic Sans', cursive, sans-serif;
+  font-size: 1.5rem;
+  margin-bottom: 1em;
+  text-shadow: 0px 2px 3px #fffbe7, 2px 0px 2px #00c3ff;
+}
+
+.retro-2000s-gif {
+  border: 4px double #0033cc;
+  border-radius: 10px;
+  width: 110px;
+  margin-top: 10px;
+  background: #ffff1c;
+  box-shadow: 0 0 10px #00c3ffcc, 0 0 4px #ff00cc66;
+}
+
+@keyframes retro-blink {
+  0%   { opacity: 1; text-shadow: 2px 2px 8px #fffb00, 0 0 10px #ff00cc; }
+  50%  { opacity: 0.6; text-shadow: 0 0 16px #ffff1c, 0 0 20px #ff00cc; }
+  100% { opacity: 1; text-shadow: 2px 2px 8px #fffb00, 0 0 10px #ff00cc; }
+}
+#root {
   max-width: 1280px;
   margin: 0 auto;
   padding: 2rem;
